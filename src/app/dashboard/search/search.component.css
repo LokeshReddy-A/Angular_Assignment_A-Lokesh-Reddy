@@ -1,0 +1,20 @@
+.search-box {
+  margin-bottom: 20px;
+  padding: 15px;
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-box label {
+  font-weight: bold;
+  color: #333;
+}
+
+.search-box input {
+  flex: 1;
+  max-width: 300px;
+}

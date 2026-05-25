@@ -1,0 +1,9 @@
+<div class="search-box">
+  <label>Search Users: </label>
+  <input 
+    type="text" 
+    [(ngModel)]="searchTerm" 
+    (input)="onSearchChange()" 
+    placeholder="Type Username or ID..."
+  >
+</div>

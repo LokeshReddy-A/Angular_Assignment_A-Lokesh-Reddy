@@ -1,0 +1,28 @@
+<div class="table-container">
+  <table>
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Username</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th>City</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- looping over the filtered list of users -->
+      <tr *ngFor="let user of filteredUsers" (click)="onRowClick(user)">
+        <td>{{ user.id }}</td>
+        <td>{{ user.username }}</td>
+        <td>{{ user.name }}</td>
+        <td>{{ user.email }}</td>
+        <td>{{ user.phone }}</td>
+        <td>{{ user.address.city }}</td>
+      </tr>
+      <tr *ngIf="filteredUsers.length === 0">
+        <td colspan="6" class="no-data">No users found.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

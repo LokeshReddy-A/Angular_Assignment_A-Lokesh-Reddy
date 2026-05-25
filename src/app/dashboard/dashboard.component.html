@@ -1,0 +1,15 @@
+<div class="dashboard-wrapper">
+  <h2>Admin Dashboard</h2>
+  
+  <div class="alert" *ngIf="selectedUserMessage">
+    {{ selectedUserMessage }}
+  </div>
+
+  <app-search></app-search>
+  
+  <!-- passing data to child using input -->
+  <app-user-table 
+    [allUsers]="users" 
+    (userClicked)="handleUserClick($event)">
+  </app-user-table>
+</div>
