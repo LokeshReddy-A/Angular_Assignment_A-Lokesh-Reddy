@@ -7,13 +7,23 @@ This is a simple Angular application that contains a login page and a dashboard 
 ## How to Run the App
 
 1. Make sure you have Node installed.
-2. Open the terminal in the project folder.
-3. Run `npm install` if you haven't already.
-4. Run the app using:
+2. Open your terminal and clone the repository:
+   ```bash
+   git clone https://github.com/LokeshReddy-A/Angular_Assignment_A-Lokesh-Reddy.git
+   ```
+3. Navigate into the project folder:
+   ```bash
+   cd Angular_Assignment_A-Lokesh-Reddy
+   ```
+4. Install the required dependencies:
+   ```bash
+   npm install
+   ```
+5. Run the application:
    ```bash
    npm run start
    ```
-5. Open your browser and go to `http://localhost:4200` to see the app.
+6. Open your browser and go to `http://localhost:4200` to see the app.
 
 ## Implemented Features
 
